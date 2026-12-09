@@ -1,0 +1,5 @@
+# ignore all the files /folders mentioned here
+# which must NOT tracked by git
+
+
+.env
